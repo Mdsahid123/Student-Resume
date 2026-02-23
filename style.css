@@ -1,0 +1,144 @@
+/* <!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet"> */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background: #e5e5e5;
+}
+
+.container {
+    width: 1000px;
+    margin: 30px auto;
+    background: #fff;
+    display: flex;
+}
+
+/* LEFT SIDE */
+.left {
+    width: 35%;
+    background: white;
+    padding: 40px 30px;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto 30px;
+}
+
+.profile-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.left h3 {
+    margin: 25px 0 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.left p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.contact p {
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+.skills ul {
+    margin-left: 18px;
+}
+
+.skills ul li {
+    margin: 6px 0;
+    font-size: 14px;
+}
+
+.languages .bar {
+    background: #ddd;
+    height: 6px;
+    border-radius: 5px;
+    margin: 5px 0 15px;
+}
+
+.languages .fill {
+    background: #9fb3c8;
+    height: 6px;
+    border-radius: 5px;
+}
+
+/* RIGHT SIDE */
+.right {
+    background: #e2edf7;
+    width: 65%;
+    padding: 50px 40px;
+}
+
+.name {
+    font-size: 40px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.job-title {
+    font-size: 18px;
+    margin: 10px 0 30px;
+    font-weight: 500;
+}
+
+.section {
+    margin-bottom: 35px;
+}
+
+.section-title {
+    background: white;
+    padding: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.right h4 {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.right h5 {
+    font-size: 14px;
+    font-weight: 600;
+    margin: 5px 0 10px;
+    color: #555;
+}
+
+.right ul {
+    margin-left: 18px;
+}
+
+.right ul li {
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+/* Responsive */
+@media(max-width:900px) {
+    .container {
+        flex-direction: column;
+        width: 95%;
+    }
+
+    .left,
+    .right {
+        width: 100%;
+    }
+}
